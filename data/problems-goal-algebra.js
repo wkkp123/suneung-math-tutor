@@ -53,7 +53,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: '교점 조건에서 $k \cdot 5^k = 5^3$ 도출',
+        title: '교점 조건에서 $k \\cdot 5^k = 5^3$ 도출',
         content: tex`
           $y = \left(\dfrac{1}{5}\right)^{x-3}$과 $y=x$의 교점 $x=k$에서:
           $$\left(\frac{1}{5}\right)^{k-3} = k \implies 5^{3-k} = k \implies \mathbf{k \cdot 5^k = 5^3}$$
@@ -102,7 +102,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '등차수열의 대칭성: $|a_6|=a_8$ ($d \neq 0$) $\implies a_7 = 0$',
+        title: '등차수열의 대칭성: $|a_6|=a_8$ ($d \\neq 0$) $\\implies a_7 = 0$',
         formula: tex`a_6 + a_8 = 0 \implies 2a_7 = 0 \implies a_7 = 0,\; a_n = (n-7)d\; (d > 0)`,
         why: '공차가 $0$이 아니므로 $a_6 \\neq a_8$, 따라서 반드시 부호가 반대($a_6 = -a_8$)이고 가운데 항 $a_7 = 0$입니다!'
       },
@@ -292,7 +292,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
       },
       {
         code: '개념 B',
-        title: '주기 $2k+1$의 약수 조건: $(2k+1) \mid (22 - 1)$',
+        title: '주기 $2k+1$의 약수 조건: $(2k+1) \\mid (22 - 1)$',
         formula: tex`a_{22} = 0 \iff (2k+1) \mid 21 \implies 2k+1 \in \{3, 7, 21\}`,
         why: '$a_1 = 0$이므로 $a_{22} = 0$이 되려면 $22 - 1 = 21$이 주기 $2k+1$의 배수여야 합니다!'
       }
@@ -362,7 +362,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
     track: '공통',
     number: 11,
     subject: '대수',
-    title: '탄젠트 함수 $f(x)=\tan ax$ 그래프와 정삼각형 넓이',
+    title: '탄젠트 함수 $f(x)=\\tan ax$ 그래프와 정삼각형 넓이',
     difficulty: '상 · 대수 삼각함수 준킬러',
     statement: tex`
       <p>양수 $a$에 대하여 열린구간 $\left(-\dfrac{\pi}{2a},\; \dfrac{3\pi}{2a}\right)$에서 정의된 함수 $f(x) = \tan ax$가 있다.</p>
@@ -384,13 +384,13 @@ export const GOAL_ALGEBRA_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '탄젠트 함수의 원점 대칭성과 주기 $\frac{\pi}{a}$',
+        title: '탄젠트 함수의 원점 대칭성과 주기 $\\frac{\\pi}{a}$',
         formula: tex`\mathrm{A}(-x_1, -y_1),\; \mathrm{B}(x_1, y_1),\; \overline{\mathrm{AC}} = \text{주기} = \frac{\pi}{a}`,
         why: '원점 대칭이므로 $\\mathrm{O}$는 선분 $\\mathrm{AB}$의 중점이고, $x$축과 평행한 선분 $\\mathrm{AC}$의 길이는 정확히 한 주기 $\\frac{\\pi}{a}$입니다!'
       },
       {
         code: '개념 B',
-        title: '정삼각형의 $x$좌표 비율로 $\tan(ax_1)=1$ 도출',
+        title: '정삼각형의 $x$좌표 비율로 $\\tan(ax_1)=1$ 도출',
         formula: tex`2x_1 = \frac{1}{2}\overline{\mathrm{AC}} = \frac{\pi}{2a} \implies x_1 = \frac{\pi}{4a} \implies y_1 = \tan\frac{\pi}{4} = 1`,
         why: '정삼각형의 꼭짓점 $\\mathrm{B}$에서 밑변 $\\mathrm{AC}$에 수선을 내리면 밑변이 이등분되므로, $\\mathrm{A}$와 $\\mathrm{B}$의 $x$좌표 차가 정확히 반주기 $\\frac{\\pi}{2a}$가 됩니다!'
       }
@@ -428,7 +428,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 B'],
-        title: '$x_1 = \frac{\pi}{4a}$ 및 높이 $2$ 확정',
+        title: '$x_1 = \\frac{\\pi}{4a}$ 및 높이 $2$ 확정',
         content: tex`
           $\triangle\mathrm{ABC}$가 정삼각형이고 밑변 $\mathrm{AC}$가 $x$축과 평행하므로, $\mathrm{A}$에서 $\mathrm{B}$까지의 가로 거리는 밑변의 절반입니다:
           $$x_1 - (-x_1) = 2x_1 = \frac{1}{2}\overline{\mathrm{AC}} = \frac{\pi}{2a} \implies x_1 = \frac{\pi}{4a}$$
@@ -470,7 +470,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '절댓값이 같은 두 항의 대칭식 $\implies$ 약수 조건',
+        title: '절댓값이 같은 두 항의 대칭식 $\\implies$ 약수 조건',
         formula: tex`a_m + a_{m+3} = 0 \implies -90 + (2m+1)d = 0 \implies (2m+1)d = 90`,
         why: '공차가 자연수이므로 두 항이 같을 수 없어 부호가 반대여야 하고, $90$의 약수 중 $(2m+1) \\ge 3$이 홀수인 경우만 후보가 됩니다!'
       },
@@ -625,7 +625,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '각 변환 공식 $\cos(\frac{\pi}{2}+x) = -\sin x$',
+        title: '각 변환 공식 $\\cos(\\frac{\\pi}{2}+x) = -\\sin x$',
         formula: tex`\cos\!\left(\frac{\pi}{2}+x\right) = -\sin x \implies 4\sin^2 x + 4\sin x - 3 = 0`,
         why: '삼각함수의 종류를 $\\sin x$ 하나로 통일하면 평범한 이차방정식이 됩니다.'
       },
@@ -664,7 +664,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 B'],
-        title: '대칭성으로 $[0, 4\pi)$ 모든 해의 합 구하기',
+        title: '대칭성으로 $[0, 4\\pi)$ 모든 해의 합 구하기',
         content: tex`
           • $[0, 2\pi)$에서 두 근은 $x = \dfrac{\pi}{2}$ 대칭 ($\frac{\pi}{6}, \frac{5\pi}{6}$) → 합 $= 2 \times \dfrac{\pi}{2} = \pi$<br/>
           • $[2\pi, 4\pi)$에서 두 근은 $x = \dfrac{5\pi}{2}$ 대칭 ($\frac{13\pi}{6}, \frac{17\pi}{6}$) → 합 $= 2 \times \dfrac{5\pi}{2} = 5\pi$<br/><br/>
@@ -681,7 +681,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
     track: '나형',
     number: 18,
     subject: '대수',
-    title: '두 로그곡선 $\log_a x$, $\log_{4a} x$와 가로선 교점 ㄱ·ㄴ·ㄷ',
+    title: '두 로그곡선 $\\log_a x$, $\\log_{4a} x$와 가로선 교점 ㄱ·ㄴ·ㄷ',
     difficulty: '상 · 대수 로그함수 준킬러',
     statement: tex`
       <p>$\dfrac{1}{4} < a < 1$인 실수 $a$에 대하여 직선 $y=1$이 두 곡선 $y=\log_a x$, $y=\log_{4a} x$와 만나는 점을 각각 $\mathrm{A, B}$라 하고, 직선 $y=-1$이 두 곡선과 만나는 점을 각각 $\mathrm{C, D}$라 하자. &lt;보기&gt;에서 옳은 것만을 있는 대로 고른 것은? [4점]</p>
@@ -790,7 +790,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '사인법칙으로 대변 $\overline{\mathrm{BC}}$ 길이 즉시 도출',
+        title: '사인법칙으로 대변 $\\overline{\\mathrm{BC}}$ 길이 즉시 도출',
         formula: tex`\overline{\mathrm{BC}} = 2R\sin A = 2 \cdot \frac{7\sqrt{3}}{3} \cdot \frac{\sqrt{3}}{2} = 7`,
         why: '외접원 반지름 $R$과 각 $A$가 주어지면 마주 보는 변 $\\overline{\\mathrm{BC}}$가 1초 만에 나옵니다.'
       },
@@ -819,7 +819,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: '사인법칙으로 $\overline{\mathrm{BC}} = 7$ 구하기',
+        title: '사인법칙으로 $\\overline{\\mathrm{BC}} = 7$ 구하기',
         content: tex`
           $$\overline{\mathrm{BC}} = 2R\sin\frac{\pi}{3} = 2 \times \frac{7\sqrt{3}}{3} \times \frac{\sqrt{3}}{2} = 7$$
         `
@@ -827,7 +827,7 @@ export const GOAL_ALGEBRA_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 B'],
-        title: '코사인법칙 적용 및 $\overline{\mathrm{AB}} \times \overline{\mathrm{AC}}$ 계산',
+        title: '코사인법칙 적용 및 $\\overline{\\mathrm{AB}} \\times \\overline{\\mathrm{AC}}$ 계산',
         content: tex`
           $$7^2 = (3k)^2 + k^2 - 2(3k)(k)\cos\frac{\pi}{3} = 9k^2 + k^2 - 3k^2 = 7k^2 \implies \mathbf{k^2 = 7}$$
           $$\therefore\; \overline{\mathrm{AB}} \times \overline{\mathrm{AC}} = (3k)(k) = 3k^2 = 21$$

@@ -11,7 +11,7 @@ export const ARCHIVE_PROBLEMS = [
     track: 'A형',
     number: 21,
     subject: '미적분Ⅰ',
-    title: '삼차함수 부등식 $f(x) \ge f\'(x)$와 $f(2)$의 최솟값',
+    title: '삼차함수 부등식 $f(x) \\ge f\'(x)$와 $f(2)$의 최솟값',
     difficulty: '최상 · 2015 수능 21번 킬러',
     statement: tex`
       <p>다음 조건을 만족시키는 모든 삼차함수 $f(x)$에 대하여 $f(2)$의 최솟값은? [4점]</p>
@@ -40,7 +40,7 @@ export const ARCHIVE_PROBLEMS = [
       },
       {
         code: '개념 B',
-        title: '차의 함수 $h(x) = f(x) - f\'(x) \ge 0$ 도입',
+        title: '차의 함수 $h(x) = f(x) - f\'(x) \\ge 0$ 도입',
         formula: tex`h(x) = x^3 - 6x^2 + (b+6)x + (c-b) \ge 0 \quad (x \ge 0)`,
         why: '부등식 조건 $f(x) \\ge f\'(x)$를 한쪽으로 몰아 새로운 삼차함수 $h(x) \\ge 0$으로 바꾸면 미지수 $b, c$의 관계가 선명해집니다.'
       },
@@ -95,7 +95,7 @@ export const ARCHIVE_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 C'],
-        title: '$h(3) \ge 0$으로 최솟값 $5$ 확정 및 등호 검증',
+        title: '$h(3) \\ge 0$으로 최솟값 $5$ 확정 및 등호 검증',
         content: tex`
           $h(x)$의 미지수 부분을 보면 $bx + (c-b) = (x-1)b + c$이므로, $2b+c$를 만들기 위해 <strong>$x = 3$</strong>을 대입합니다!<br/>
           $$h(3) = 27 - 54 + 3(b+6) + (c-b) = 2b + c - 9 \ge 0 \implies \mathbf{2b + c \ge 9}$$
@@ -145,7 +145,7 @@ export const ARCHIVE_PROBLEMS = [
       },
       {
         code: '개념 C',
-        title: '표준화 $Z = \frac{X - m}{\sigma}$와 표 값 차 계산',
+        title: '표준화 $Z = \\frac{X - m}{\\sigma}$와 표 값 차 계산',
         formula: tex`m=14,\; \sigma=5 \implies \mathrm{P}(17 \le X \le 18) = \mathrm{P}(0.6 \le Z \le 0.8)`,
         why: '확정된 평균 $m=14$로 표준화하면 주어진 표의 $0.6$과 $0.8$이 정확히 나옵니다.'
       }
@@ -282,8 +282,8 @@ export const ARCHIVE_PROBLEMS = [
         title: '도함수 $f\'(x) = 4x^2(x-1)$ 완전 확정',
         content: tex`
           $f'(x)$는 최고차항의 계수가 $4$인 삼차함수입니다.<br/>
-          $f'(0)=0$이고 $x=0$의 좌우 구간 $(-\infty, 0)$, $(0, k)$에서 모두 $f'(x) < 0$이므로 $x=0$은 $f'(x)=0$의 중근입니다.<br/>
-          따라서 $f'(x) = 4x^2(x-c)$ ($c \ge k > 0$)이고, $f'(2) = 16$을 대입하면:
+          $f'(0)=0$이고 $x=0$의 좌우 구간 $(-\\infty, 0)$, $(0, k)$에서 모두 $f'(x) < 0$이므로 $x=0$은 $f'(x)=0$의 중근입니다.<br/>
+          따라서 $f'(x) = 4x^2(x-c)$ ($c \\ge k > 0$)이고, $f'(2) = 16$을 대입하면:
           $$4(4)(2 - c) = 16 \implies 2 - c = 1 \implies \mathbf{c = 1}$$
           $$\therefore\; f'(x) = 4x^2(x-1) = 4x^3 - 4x^2$$
         `
@@ -338,7 +338,7 @@ export const ARCHIVE_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '대칭 차분 극한 $\lim_{h\to 0+}\frac{|f(x+h)|-|f(x-h)|}{h}$의 정체',
+        title: '대칭 차분 극한 $\\lim_{h\\to 0+}\\frac{|f(x+h)|-|f(x-h)|}{h}$의 정체',
         formula: tex`L(x) = \begin{cases} 2f'(x) & (f(x) > 0) \\ 0 & (f(x) = 0) \\ -2f'(x) & (f(x) < 0) \end{cases}`,
         why: '$f(x)$가 $0$을 뚫고 지나가는 단일 실근($f\'(r) \\neq 0$)에서 $L(x)$는 좌우 부호가 뒤집히며 반드시 불연속이 됩니다!'
       },
@@ -384,8 +384,8 @@ export const ARCHIVE_PROBLEMS = [
           $L(x) = \displaystyle\lim_{h \to 0+} \frac{|f(x+h)| - |f(x-h)|}{h}$라 하면:<br/>
           • $f(x) > 0$: $L(x) = 2f'(x)$<br/>
           • $f(x) < 0$: $L(x) = -2f'(x)$<br/>
-          • $f(x) = 0$: $|f(x+h)| \approx |f'(x)|h$, $|f(x-h)| \approx |f'(x)|h$이므로 분자가 상쇄되어 $L(x) = 0$.<br/>
-          따라서 $f(r)=0$이면서 $f'(r) \neq 0$인 점(단일 실근)에서는 $L(x)$의 좌극한과 우극한이 $\pm 2f'(r) \neq 0$으로 달라져 불연속입니다.
+          • $f(x) = 0$: $|f(x+h)| \approx |f'(x)|h$, $|f(x-h)| \\approx |f'(x)|h$이므로 분자가 상쇄되어 $L(x) = 0$.<br/>
+          따라서 $f(r)=0$이면서 $f'(r) \\neq 0$인 점(단일 실근)에서는 $L(x)$의 좌극한과 우극한이 $\\pm 2f'(r) \neq 0$으로 달라져 불연속입니다.
         `
       },
       {
@@ -441,7 +441,7 @@ export const ARCHIVE_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '4로 나눈 나머지($\bmod 4$) 4개 그룹으로 분류',
+        title: '4로 나눈 나머지($\\bmod 4$) 4개 그룹으로 분류',
         formula: tex`R_0=\{4,8\},\quad R_1=\{1,5\},\quad R_2=\{2,6\},\quad R_3=\{3,7\} \quad (\text{각 2개씩!})`,
         why: '합이 4의 배수인지와 곱이 4의 배수인지 둘 다 오직 4로 나눈 나머지만 보면 100% 결정됩니다!'
       },
@@ -537,9 +537,9 @@ export const ARCHIVE_PROBLEMS = [
       },
       {
         code: '개념 B',
-        title: '같은 것이 있는 순열 ($\frac{4!}{2!}$)로 나열 경우의 수 계산',
+        title: '같은 것이 있는 순열 ($\\frac{4!}{2!}$)로 나열 경우의 수 계산',
         formula: tex`\{2, 3, 4, 5\} \to 4! = 24, \qquad \{3, 3, 4, 4\} \to \frac{4!}{2!2!} = 6`,
-        why: '남은 두 수 $\{x, y\}$의 구성이 $\{2, 5\}$인지 $\{3, 4\}$인지에 따라 중복 숫자 개수가 달라지므로, 멀티셋 단위로 나누어 순열을 계산합니다.'
+        why: '남은 두 수 $\\{x, y\\}$의 구성이 $\\{2, 5\\}$인지 $\\{3, 4\\}$인지에 따라 중복 숫자 개수가 달라지므로, 멀티셋 단위로 나누어 순열을 계산합니다.'
       }
     ],
     order: [

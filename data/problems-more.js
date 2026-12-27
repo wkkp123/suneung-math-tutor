@@ -41,7 +41,7 @@ export const MORE_PROBLEMS = [
       },
       {
         code: '개념 C',
-        title: '점화식 역추적 ($a_3 \to a_2 \to a_1$)',
+        title: '점화식 역추적 ($a_3 \\to a_2 \\to a_1$)',
         formula: tex`a_n = \begin{cases} 2a_{n+1} & (\text{짝수/0에서 온 경우, 항상 가능}) \\[4pt] a_{n+1} + 3 & (\text{홀수에서 온 경우, } a_{n+1}+3\text{이 홀수일 때만}) \end{cases}`,
         why: '$a_3$이 확정되면 2칸만 거꾸로 올라가면 모든 가능한 $a_1$을 빠짐없이 찾을 수 있습니다.'
       }
@@ -87,7 +87,7 @@ export const MORE_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 C'],
-        title: '각 $a_3$에서 $a_2 \to a_1$ 역추적',
+        title: '각 $a_3$에서 $a_2 \\to a_1$ 역추적',
         content: tex`
           역연산: $a_n = 2a_{n+1}$ (항상), 또는 $a_{n+1}$이 짝수일 때만 $a_n = a_{n+1}+3$.<br/>
           • <strong>$a_3 = 0$</strong> ($a_4=0$): $a_2 \neq 0$이어야 $|a_2|\neq|a_4|$. 따라서 $a_2 = 3$ (홀수) $\implies a_1 = 6$ (유일!).<br/>
@@ -121,7 +121,7 @@ export const MORE_PROBLEMS = [
     track: '공통',
     number: 21,
     subject: '미적분Ⅰ',
-    title: '극한 $\lim_{x\to\alpha}\frac{f(2x+1)}{f(x)}$ 존재 조건과 삼차함수',
+    title: '극한 $\\lim_{x\\to\\alpha}\\frac{f(2x+1)}{f(x)}$ 존재 조건과 삼차함수',
     difficulty: '상 · 준킬러',
     statement: tex`
       <p>최고차항의 계수가 $1$인 삼차함수 $f(x)$와 두 정수 $a, b$에 대하여</p>
@@ -143,7 +143,7 @@ export const MORE_PROBLEMS = [
       },
       {
         code: '개념 B',
-        title: '반복 함수 $T(\alpha)=2\alpha+1$의 고정점과 발산 논리',
+        title: '반복 함수 $T(\\alpha)=2\\alpha+1$의 고정점과 발산 논리',
         formula: tex`T(\alpha) + 1 = 2(\alpha + 1) \implies \alpha \neq -1\text{이면 } \alpha, T(\alpha), T(T(\alpha)), \dots \text{ 는 무한히 많은 서로 다른 실근!}`,
         why: '삼차방정식 $f(x)=0$은 실근이 최대 3개뿐이므로, 실근 $\\alpha$는 $T(\\alpha)=\\alpha$인 고정점 $\\alpha=-1$ 외에는 절대 가질 수 없습니다!'
       },
@@ -187,7 +187,7 @@ export const MORE_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 B'],
-        title: '유일한 실근 $\alpha = -1$ 확정',
+        title: '유일한 실근 $\\alpha = -1$ 확정',
         content: tex`
           $\alpha$가 $f(x)=0$의 실근이면 $2\alpha+1$도 실근이고, $2(2\alpha+1)+1 = 4\alpha+3$도 실근입니다.<br/>
           그런데 $2\alpha+1 - (-1) = 2(\alpha+1)$이므로 만약 $\alpha \neq -1$이라면 $-1$로부터의 거리가 계속 $2$배씩 커지며 서로 다른 실근이 무한히 많이 생기게 되어, 삼차방정식이라는 사실에 모순입니다.<br/>
@@ -648,7 +648,7 @@ export const MORE_PROBLEMS = [
       },
       {
         code: '개념 B',
-        title: '좌측($x<0$)과 우측($x \ge 0$) 각각의 치역 분석',
+        title: '좌측($x<0$)과 우측($x \\ge 0$) 각각의 치역 분석',
         formula: tex`x<0: 3^{x+2} \in (0, 9), \qquad x \ge 0: \log_2(x+4) \in [2, \infty)`,
         why: '양쪽에서 각각 최대 2개씩 만나야 합쳐서 $g(t)=4$가 가능하므로, 두 치역 모두 안에 $n$이 들어가야(즉 부호가 바뀌어야) 합니다!'
       }
@@ -718,7 +718,7 @@ export const MORE_PROBLEMS = [
     track: '확률과 통계',
     number: 30,
     subject: '확률과 통계',
-    title: '단조증가 함수 $f: X \to X$의 대칭 분할 카운팅',
+    title: '단조증가 함수 $f: X \\to X$의 대칭 분할 카운팅',
     difficulty: '최상 · 선택 킬러',
     statement: tex`
       <p>집합 $X = \{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\}$에 대하여 다음 조건을 만족시키는 함수 $f: X \to X$의 개수를 구하시오. [4점]</p>
@@ -737,7 +737,7 @@ export const MORE_PROBLEMS = [
         code: '개념 A',
         title: '조건 (다)로 $f(5)$와 $f(6)$의 가능한 쌍 축소',
         formula: tex`1 \le f(5) \le 5,\; 6 \le f(6) \le 10,\; f(6)=f(5)+6 \implies f(5) \in \{1, 2, 3, 4\}`,
-        why: '$f(5)$와 $f(6)$을 고정하면 앞쪽 $\{1..5\}$와 뒤쪽 $\{6..10\}$이 서로 완벽하게 독립적인 두 문제로 쪼개집니다!'
+        why: '$f(5)$와 $f(6)$을 고정하면 앞쪽 $\\{1..5\\}$와 뒤쪽 $\\{6..10\\}$이 서로 완벽하게 독립적인 두 문제로 쪼개집니다!'
       },
       {
         code: '개념 B',
@@ -757,12 +757,12 @@ export const MORE_PROBLEMS = [
         step: 1,
         conceptCodes: ['개념 A'],
         action: '$f(6) = f(5) + 6 \\le 10$에서 $(f(5), f(6))$이 $(1,7), (2,8), (3,9), (4,10)$의 4가지뿐임을 확인한다.',
-        tip: '쌍이 정해지면 앞쪽 $\{1..5\}$와 뒤쪽 $\{6..10\}$은 곱의 법칙으로 연결됩니다.'
+        tip: '쌍이 정해지면 앞쪽 $\\{1..5\\}$와 뒤쪽 $\\{6..10\\}$은 곱의 법칙으로 연결됩니다.'
       },
       {
         step: 2,
         conceptCodes: ['개념 C'],
-        action: '앞쪽 $\{1,2,3,4,5\}$에서 $f(1)=1$, $f(x) \\le x$, 비감소, $f(5)=k$인 경우의 수 $L(k)$를 $k=1,2,3,4$에 대해 구한다.',
+        action: '앞쪽 $\\{1,2,3,4,5\\}$에서 $f(1)=1$, $f(x) \\le x$, 비감소, $f(5)=k$인 경우의 수 $L(k)$를 $k=1,2,3,4$에 대해 구한다.',
         tip: '중복조합에서 $f(2)>2$ 등 불가능한 경우를 빼거나 표로 세면 1분 안에 구할 수 있습니다.'
       },
       {
@@ -841,7 +841,7 @@ export const MORE_PROBLEMS = [
       },
       {
         code: '개념 B',
-        title: '기본 교점 $\alpha, \beta$와 접선 $y=x+3$의 역할',
+        title: '기본 교점 $\\alpha, \\beta$와 접선 $y=x+3$의 역할',
         formula: tex`f(1)=4,\; f'(1)=1 \implies (1,4)\text{에서의 접선은 } y = x + 3`,
         why: '이미 $x=\\alpha, \\beta$ 두 교점이 확보되어 있으므로, 추가 교점이 딱 1개($x=1$)뿐이려면 $(1,4)$에서의 접선 $y=x+3$이 바로 두 직선 중 하나여야 합니다!'
       },
@@ -887,7 +887,7 @@ export const MORE_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 B'],
-        title: '접선 $y=x+3$과 실근 $\alpha = -3$ 확정',
+        title: '접선 $y=x+3$과 실근 $\\alpha = -3$ 확정',
         content: tex`
           $f(1) = 4$, $f'(1) = 1$이므로 점 $(1, 4)$에서의 접선의 방정식은
           $$y = 1(x - 1) + 4 = x + 3$$
@@ -1051,7 +1051,7 @@ export const MORE_PROBLEMS = [
       },
       {
         code: '개념 B',
-        title: '구간 $x<1$ 전체에서 뾰족점이 없을 조건 ($c \ge 1$)',
+        title: '구간 $x<1$ 전체에서 뾰족점이 없을 조건 ($c \\ge 1$)',
         formula: tex`x < 1\text{에서 부호 변화 없음} \implies c \ge 1 \text{ (또는 } c=0\text{)}`,
         why: '$x < 1$ 구간에서 $f(x)-g(x)$가 부호를 한 번도 바꾸지 않아야 하므로 절댓값이 하나의 부호($+$ 또는 $-$)로 통째로 벗겨집니다.'
       },

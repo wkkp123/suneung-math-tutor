@@ -81,7 +81,7 @@ export const EXTRA_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 C'],
-        title: '$a_3 \to a_4 \to a_5 = 0$ 역추적으로 $k$ 구하기',
+        title: '$a_3 \\to a_4 \\to a_5 = 0$ 역추적으로 $k$ 구하기',
         content: tex`
           $a_5 = 0$이 되려면 <strong>$a_4 = 0$</strong> (그다음 연산 B) 또는 <strong>$a_4 = \dfrac{2}{3}k$</strong> (그다음 연산 A)여야 합니다.<br/>
           (단, $a_3 \neq 0$이므로 $a_4 = 0$이 되려면 $a_3 = \dfrac{2}{3}k$여야 합니다.)<br/><br/>
@@ -136,7 +136,7 @@ export const EXTRA_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '교집합 사건의 여사건 전략: $n(A \cap B) = n(A) - n(A \cap B^c)$',
+        title: '교집합 사건의 여사건 전략: $n(A \\cap B) = n(A) - n(A \\cap B^c)$',
         formula: tex`(\text{앞면 } \ge 3 \text{ 이고 연속 있음}) = (\text{앞면 } \ge 3) - (\text{앞면 } \ge 3 \text{ 이고 연속 없음})`,
         why: '"연속해서 나오는 경우가 있다"를 직접 세면 2개 연속, 3개 연속, 두 덩어리 등 너무 복잡하지만, "연속이 아예 없다(이웃하지 않는다)"를 빼면 10초 만에 끝납니다!'
       },
@@ -209,7 +209,7 @@ export const EXTRA_PROBLEMS = [
     track: '가형',
     number: 29,
     subject: '기하',
-    title: '평면벡터 합 $\vec{AX}=\frac{1}{4}(\vec{AP}+\vec{AR})+\frac{1}{2}\vec{AQ}$ 영역 넓이',
+    title: '평면벡터 합 $\\vec{AX}=\\frac{1}{4}(\\vec{AP}+\\vec{AR})+\\frac{1}{2}\\vec{AQ}$ 영역 넓이',
     difficulty: '최상 · 개정 전 기하 29번 킬러',
     statement: tex`
       <p>좌표평면에서 넓이가 $9$인 삼각형 $\mathrm{ABC}$의 세 변 $\mathrm{AB, BC, CA}$ 위를 움직이는 점을 각각 $\mathrm{P, Q, R}$라 할 때,</p>
@@ -302,7 +302,7 @@ export const EXTRA_PROBLEMS = [
     track: '나형',
     number: 30,
     subject: '미적분Ⅰ',
-    title: '역함수 합성방정식 $4f\'(x)+12x-18=(f\'\circ g)(x)$와 $k$의 범위',
+    title: '역함수 합성방정식 $4f\'(x)+12x-18=(f\'\\circ g)(x)$와 $k$의 범위',
     difficulty: '최상 · 역대급 30번 킬러',
     statement: tex`
       <p>실수 $k$에 대하여 함수 $f(x) = x^3 - 3x^2 + 6x + k$의 역함수를 $g(x)$라 하자.</p>
@@ -319,7 +319,7 @@ export const EXTRA_PROBLEMS = [
         code: '개념 A',
         title: '도함수 $f\'(x)$의 완전제곱식 대칭 구조 발견',
         formula: tex`f'(x) = 3(x-1)^2 + 3 \implies 4f'(x)+12x-18 = 3(2x-1)^2 + 3`,
-        why: '좌변과 우변이 똑같이 $3(\;\cdot\;)^2 + 3$ 꼴로 변형되는 순간, 무서워 보이던 역함수 합성 방정식이 단숨에 일차식으로 풀립니다!'
+        why: '좌변과 우변이 똑같이 $3(\\;\\cdot\\;)^2 + 3$ 꼴로 변형되는 순간, 무서워 보이던 역함수 합성 방정식이 단숨에 일차식으로 풀립니다!'
       },
       {
         code: '개념 B',
@@ -430,13 +430,13 @@ export const EXTRA_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '코사인법칙으로 공통 대각선 $\overline{\mathrm{AC}}$ 구하기',
+        title: '코사인법칙으로 공통 대각선 $\\overline{\\mathrm{AC}}$ 구하기',
         formula: tex`\overline{\mathrm{BC}}^2 = \overline{\mathrm{AB}}^2 + \overline{\mathrm{AC}}^2 - 2\overline{\mathrm{AB}}\cdot\overline{\mathrm{AC}}\cos\frac{\pi}{3}`,
         why: '삼각형 $\\mathrm{ABC}$에서 두 변과 한 각이 주어졌으므로 나머지 한 변(공통 대각선 $\\mathrm{AC}$)을 이차방정식으로 바로 확정할 수 있습니다.'
       },
       {
         code: '개념 B',
-        title: '삼각형 넓이 공식 $S = \frac{1}{2}ab\sin\theta$와 넓이 비 연결',
+        title: '삼각형 넓이 공식 $S = \\frac{1}{2}ab\\sin\\theta$와 넓이 비 연결',
         formula: tex`S_{\mathrm{ACD}} = \frac{1}{2}\overline{\mathrm{AD}}\cdot\overline{\mathrm{CD}}\sin\theta = \frac{5}{6}S_{\mathrm{ABC}}`,
         why: '$\\overline{\\mathrm{AD}}$와 $\\overline{\\mathrm{CD}}$를 따로 구할 필요 없이 곱($9$)이 통째로 주어져 있으므로 $\\sin\\theta$가 즉시 나옵니다!'
       },
@@ -471,7 +471,7 @@ export const EXTRA_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: '코사인법칙으로 $\overline{\mathrm{AC}}$ 길이 확정',
+        title: '코사인법칙으로 $\\overline{\\mathrm{AC}}$ 길이 확정',
         content: tex`
           $\overline{\mathrm{AC}} = x$ ($x > 0$)라 두고 $\triangle\mathrm{ABC}$에서 코사인법칙을 적용하면:
           $$(\sqrt{13})^2 = 3^2 + x^2 - 2(3)(x)\cos\frac{\pi}{3}$$
@@ -482,7 +482,7 @@ export const EXTRA_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 B'],
-        title: '넓이 비 $6:5$를 이용해 $\sin\theta$ 구하기',
+        title: '넓이 비 $6:5$를 이용해 $\\sin\\theta$ 구하기',
         content: tex`
           $\triangle\mathrm{ABC}$의 넓이는:
           $$S_{\mathrm{ABC}} = \frac{1}{2} \times 3 \times 4 \times \sin\frac{\pi}{3} = 6 \times \frac{\sqrt{3}}{2} = 3\sqrt{3}$$
@@ -494,7 +494,7 @@ export const EXTRA_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 C'],
-        title: '사인법칙 적용 및 $\frac{R}{\sin\theta}$ 계산',
+        title: '사인법칙 적용 및 $\\frac{R}{\\sin\\theta}$ 계산',
         content: tex`
           $\triangle\mathrm{ACD}$에서 사인법칙에 의해 $\dfrac{\overline{\mathrm{AC}}}{\sin\theta} = 2R \implies R = \dfrac{4}{2\sin\theta} = \dfrac{2}{\sin\theta}$.<br/>
           따라서:
@@ -527,13 +527,13 @@ export const EXTRA_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '정규분포 대칭성: $\mathrm{P}(X \le a) \ge \frac{1}{2} \iff a \ge m$',
+        title: '정규분포 대칭성: $\\mathrm{P}(X \\le a) \\ge \\frac{1}{2} \\iff a \\ge m$',
         formula: tex`X \sim \mathrm{N}(1, t^2),\; \mathrm{P}(X \le 5t) \ge \frac{1}{2} \iff 5t \ge 1 \iff t \ge 0.2`,
         why: '정규분포는 평균 $m=1$을 기준으로 좌우 대칭이므로, 누적확률이 $\\frac{1}{2}$ 이상이려면 경계값 $5t$가 평균 $1$ 이상이어야 합니다.'
       },
       {
         code: '개념 B',
-        title: '표준화 $Z = \frac{X - m}{\sigma}$로 미지수 $t$ 정리하기',
+        title: '표준화 $Z = \\frac{X - m}{\\sigma}$로 미지수 $t$ 정리하기',
         formula: tex`Z = \frac{X - 1}{t} \implies \mathrm{P}(t - 1 \le Z \le t + 1)`,
         why: '구간 양 끝에서 평균 $1$을 빼고 표준편차 $t$로 나누면, 놀랍게도 길이가 항상 $2$로 고정된 구간 $[t-1, t+1]$이 나타납니다!'
       },
@@ -568,7 +568,7 @@ export const EXTRA_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: '$t$의 범위 확정 ($t \ge 0.2$)',
+        title: '$t$의 범위 확정 ($t \\ge 0.2$)',
         content: tex`
           $X \sim \mathrm{N}(1, t^2)$의 평균은 $m = 1$입니다.<br/>
           정규분포의 대칭성에 의해 $\mathrm{P}(X \le 5t) \ge \dfrac{1}{2}$이려면
@@ -663,7 +663,7 @@ export const EXTRA_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: '분모 사건 $A$ ($w \ge 2$)의 가중치 계산',
+        title: '분모 사건 $A$ ($w \\ge 2$)의 가중치 계산',
         content: tex`
           눈 5 이상(W, 확률 $\dfrac{1}{3}$)이 $w$번, 눈 4 이하(B, 확률 $\dfrac{2}{3}$)가 $(5-w)$번 나오면:<br/>
           $a_5 + b_5 = 2w + (5-w) = w + 5 \ge 7 \iff \mathbf{w \ge 2}$.<br/>
@@ -687,7 +687,7 @@ export const EXTRA_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 C'],
-        title: '분자 사건 $A \cap B$ 계산 및 $p+q$ 도출',
+        title: '분자 사건 $A \\cap B$ 계산 및 $p+q$ 도출',
         content: tex`
           사건 $A \cap B$는:<br/>
           • <strong>처음 3회</strong>: W 1번, B 2번 $\implies {}_3\mathrm{C}_1 \cdot 1^1 \cdot 2^2 = 3 \times 4 = 12$<br/>

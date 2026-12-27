@@ -61,7 +61,7 @@ export const GOAL_PROB_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 A'],
-        title: '여사건(합 $\le 5$) 계산 및 최종 확률 도출',
+        title: '여사건(합 $\\le 5$) 계산 및 최종 확률 도출',
         content: tex`
           세 수의 합이 $5$ 이하인 경우는:<br/>
           • $\{1, 1, 2\}$ (합 $4$): $ {}_2\mathrm{C}_2 \times {}_2\mathrm{C}_1 = 2$<br/>
@@ -97,7 +97,7 @@ export const GOAL_PROB_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '평균 3 기준 편차 치환 ($y_i = x_i - 3 \in \{-2,-1,0,1,2\}$)',
+        title: '평균 3 기준 편차 치환 ($y_i = x_i - 3 \\in \\{-2,-1,0,1,2\\}$)',
         formula: tex`\sum_{i=1}^{5} y_i = 0, \qquad |y_{i+1} - y_i| \le 2`,
         why: '모든 수에서 평균 $3$을 빼면 합이 $0$인 대칭 문제가 되어, 금지 쌍이 $\\{-2, +1\\}$, $\\{-2, +2\\}$, $\\{-1, +2\\}$로 한눈에 보입니다!'
       },
@@ -105,7 +105,7 @@ export const GOAL_PROB_PROBLEMS = [
         code: '개념 B',
         title: '극단 숫자($1, 5$)의 개수별 분류와 이웃 금지 여사건',
         formula: tex`1\text{과 }5\text{가 포함되면 금지 이웃 쌍 } (1,4),\; (1,5),\; (2,5)\text{ 차단!}`,
-        why: '$1$과 $5$가 하나도 없는 $\{2,3,4\}$만으로 이루어진 경우는 조건 (나)가 자동 만족되므로, $\{1, 5\}$ 포함 개수별로 나누어 세면 정확합니다.'
+        why: '$1$과 $5$가 하나도 없는 $\\{2,3,4\\}$만으로 이루어진 경우는 조건 (나)가 자동 만족되므로, $\\{1, 5\\}$ 포함 개수별로 나누어 세면 정확합니다.'
       }
     ],
     order: [
@@ -132,7 +132,7 @@ export const GOAL_PROB_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: 'Case 1: $1, 5$가 없는 경우 ($\{2, 3, 4\}$만 사용)',
+        title: 'Case 1: $1, 5$가 없는 경우 ($\\{2, 3, 4\\}$만 사용)',
         content: tex`
           $\{2, 3, 4\}$ 안에서는 어떤 두 수도 차가 $2$ 이하이므로 조건 (나)가 자동 만족됩니다.<br/>
           • $\{3, 3, 3, 3, 3\}$: $1$가지<br/>
@@ -344,7 +344,7 @@ export const GOAL_PROB_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '곱이 6의 배수 $\iff$ 2의 배수 1개 이상 AND 3의 배수 1개 이상',
+        title: '곱이 6의 배수 $\\iff$ 2의 배수 1개 이상 AND 3의 배수 1개 이상',
         formula: tex`A^c \cup B^c: \text{(2의 배수 0개)} \cup \text{(3의 배수 0개)}`,
         why: '여사건은 "짝수가 한 번도 안 나오거나, 3의 배수가 한 번도 안 나오는 경우"입니다.'
       },
@@ -352,7 +352,7 @@ export const GOAL_PROB_PROBLEMS = [
         code: '개념 B',
         title: '포함배제의 원리로 여사건 확률 정확히 계산',
         formula: tex`\mathrm{P}(A^c \cup B^c) = \left(\frac{3}{6}\right)^5 + \left(\frac{4}{6}\right)^5 - \left(\frac{2}{6}\right)^5`,
-        why: '짝수도 없고 3의 배수도 없는 $\{1, 5\}$만 뽑힌 경우가 양쪽에서 중복 카운트되므로 반드시 한 번 빼줘야 합니다!'
+        why: '짝수도 없고 3의 배수도 없는 $\\{1, 5\\}$만 뽑힌 경우가 양쪽에서 중복 카운트되므로 반드시 한 번 빼줘야 합니다!'
       }
     ],
     order: [
@@ -422,7 +422,7 @@ export const GOAL_PROB_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '정규분포 절반 넓이 $\frac{1}{2}$을 이용한 꼬리 확률 매칭',
+        title: '정규분포 절반 넓이 $\\frac{1}{2}$을 이용한 꼬리 확률 매칭',
         formula: tex`\mathrm{P}\!\left(0 \le Z \le \frac{4}{3}\right) + \mathrm{P}\!\left(Z \ge \frac{8-m}{\sigma}\right) = \frac{1}{2} \implies \frac{8-m}{\sigma} = \frac{4}{3}`,
         why: '$m$과 $\\sigma$를 각각 구할 수 없지만, 구하는 식에도 정확히 $\\frac{8-m}{\\sigma}$ 덩어리가 그대로 들어갑니다!'
       }
@@ -445,7 +445,7 @@ export const GOAL_PROB_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: '표준화로 $\frac{8-m}{\sigma} = \frac{4}{3}$ 도출',
+        title: '표준화로 $\\frac{8-m}{\\sigma} = \\frac{4}{3}$ 도출',
         content: tex`
           $\mathrm{P}(4 \le X \le 8) = \mathrm{P}\!\left(-\dfrac{4}{3} \le Z \le 0\right) = \mathrm{P}\!\left(0 \le Z \le \dfrac{4}{3}\right)$입니다.<br/>
           따라서 $\mathrm{P}\!\left(0 \le Z \le \dfrac{4}{3}\right) + \mathrm{P}\!\left(Z \ge \dfrac{8-m}{\sigma}\right) = \dfrac{1}{2}$이므로 <strong>$\dfrac{8-m}{\sigma} = \dfrac{4}{3}$</strong>입니다.
@@ -486,13 +486,13 @@ export const GOAL_PROB_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '전확률 공식: 공 3 뽑을 때($\frac{2}{5}$) + 공 4 뽑을 때($\frac{3}{5}$)',
+        title: '전확률 공식: 공 3 뽑을 때($\\frac{2}{5}$) + 공 4 뽑을 때($\\frac{3}{5}$)',
         formula: tex`\mathrm{P}(\text{합 }10) = \frac{2}{5}\cdot\frac{N_3}{6^3} + \frac{3}{5}\cdot\frac{N_4}{6^4}`,
         why: '두 배반사건으로 나누어 각각의 주사위 눈 합 $=10$인 경우의 수 $N_3, N_4$를 구해 가중합하면 됩니다.'
       },
       {
         code: '개념 B',
-        title: '주사위 눈($1 \sim 6$) 합 방정식의 중복조합 + 상한 초과 여사건',
+        title: '주사위 눈($1 \\sim 6$) 합 방정식의 중복조합 + 상한 초과 여사건',
         formula: tex`x_1+x_2+x_3=10 \implies {}_3\mathrm{H}_7 - 3\cdot{}_3\mathrm{H}_1 = 36 - 9 = 27`,
         why: '각 변수에 1씩 미리 주고 중복조합을 구한 뒤, 7 이상(6 초과)이 되는 경우만 빼면 10초 만에 $N_3=27, N_4=80$이 나옵니다!'
       }
@@ -517,7 +517,7 @@ export const GOAL_PROB_PROBLEMS = [
         conceptCodes: ['개념 B'],
         title: '$N_3 = 27$, $N_4 = 80$ 구하기',
         content: tex`
-          • <strong>3번 던져 합 10</strong>: $x_1'+x_2'+x_3'=7$ ($0 \le x_i' \le 5$).<br/>
+          • <strong>3번 던져 합 10</strong>: $x_1'+x_2'+x_3'=7$ ($0 \\le x_i' \le 5$).<br/>
           전체 $ {}_3\mathrm{H}_7 = {}_9\mathrm{C}_2 = 36$에서 한 변수가 $6$ 이상인 경우($3 \times {}_3\mathrm{H}_1 = 9$)를 빼면 $N_3 = \mathbf{27}$.<br/><br/>
           • <strong>4번 던져 합 10</strong>: $x_1'+x_2'+x_3'+x_4'=6$ ($0 \le x_i' \le 5$).<br/>
           전체 $ {}_4\mathrm{H}_6 = {}_9\mathrm{C}_3 = 84$에서 한 변수가 $6$인 경우($4$가지)를 빼면 $N_4 = \mathbf{80}$.
@@ -542,7 +542,7 @@ export const GOAL_PROB_PROBLEMS = [
     track: '6월 모평',
     number: 29,
     subject: '확률과 통계',
-    title: '조건 $f(x) \le x$와 치역 원소 3개인 함수의 개수',
+    title: '조건 $f(x) \\le x$와 치역 원소 3개인 함수의 개수',
     difficulty: '상 · 경우의 수 29번',
     statement: tex`
       <p>집합 $X = \{1, 2, 3, 4, 5\}$에 대하여 다음 조건을 만족시키는 함수 $f: X \to X$의 개수를 구하시오. [4점]</p>
@@ -558,13 +558,13 @@ export const GOAL_PROB_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '$f(1) = 1$ 강제 $\implies$ 치역은 $\{1, a, b\}$ ($1 < a < b \le 5$) 6종류뿐!',
+        title: '$f(1) = 1$ 강제 $\\implies$ 치역은 $\\{1, a, b\\}$ ($1 < a < b \\le 5$) 6종류뿐!',
         formula: tex`f(1) \le 1 \implies f(1)=1 \implies 1\text{은 무조건 치역에 포함! 나머지 } 2\text{개 선택 } = {}_4\mathrm{C}_2 = 6`,
-        why: '치역 후보를 $\{1, a, b\}$ 6가지로 고정하면, 각 치역마다 전사(치역=3개) 함수 개수를 포함배제로 깔끔하게 셀 수 있습니다!'
+        why: '치역 후보를 $\\{1, a, b\\}$ 6가지로 고정하면, 각 치역마다 전사(치역=3개) 함수 개수를 포함배제로 깔끔하게 셀 수 있습니다!'
       },
       {
         code: '개념 B',
-        title: '각 치역 $\{1, a, b\}$별 $f(x) \le x$ 제약 하의 포함배제',
+        title: '각 치역 $\\{1, a, b\\}$별 $f(x) \\le x$ 제약 하의 포함배제',
         formula: tex`\text{치역 } \{1,a,b\} \text{ 안으로 가는 전체} - (a\text{ 미사용}) - (b\text{ 미사용}) + (a, b\text{ 모두 미사용})`,
         why: '$1$은 이미 $f(1)=1$로 확보되어 있으므로, 오직 $a$와 $b$가 각각 최소 1번씩 뽑히기만 하면 됩니다!'
       }
@@ -587,7 +587,7 @@ export const GOAL_PROB_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: '치역 $\{1, a, b\}$ 6가지 설정',
+        title: '치역 $\\{1, a, b\\}$ 6가지 설정',
         content: tex`
           $f(1) \le 1$이므로 $f(1) = 1$로 고정입니다. 따라서 치역은 $\{1, a, b\}$ ($2 \le a < b \le 5$)의 $6$가지입니다.
         `
@@ -635,7 +635,7 @@ export const GOAL_PROB_PROBLEMS = [
         code: '개념 A',
         title: '여사건 + 관심 자리(양 끝 2자리)만 뽑는 확률 축소',
         formula: tex`\text{양 끝 곱} > 6 \iff \text{양 끝 모두 } 3 \implies \mathrm{P}(\text{여사건}) = \frac{3}{7} \times \frac{2}{6} = \frac{1}{7}`,
-        why: '7장을 다 배열하는 같은 것이 있는 순열 $\frac{7!}{2!2!3!}$을 계산할 필요 없이, 양 끝 2자리에 $3$이 올 확률만 구하면 3초 만에 끝납니다!'
+        why: '7장을 다 배열하는 같은 것이 있는 순열 $\\frac{7!}{2!2!3!}$을 계산할 필요 없이, 양 끝 2자리에 $3$이 올 확률만 구하면 3초 만에 끝납니다!'
       }
     ],
     order: [

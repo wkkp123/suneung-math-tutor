@@ -25,7 +25,7 @@ const BASE_PROBLEMS = [
       <div class="condition-box">
         <p>함수 $f(x)$에 대하여 $f(k-1)f(k+1) < 0$을 만족시키는 정수 $k$는 존재하지 않는다.</p>
       </div>
-      <p>$f'\!\left(-\dfrac{1}{4}\right) = -\dfrac{1}{4}$, $f'\!\left(\dfrac{1}{4}\right) < 0$일 때, $f(8)$의 값을 구하시오. [4점]</p>
+      <p>$f'\\!\\left(-\\dfrac{1}{4}\\right) = -\\dfrac{1}{4}$, $f'\!\left(\dfrac{1}{4}\right) < 0$일 때, $f(8)$의 값을 구하시오. [4점]</p>
     `,
     choices: null,
     answer: '483',
@@ -101,7 +101,7 @@ const BASE_PROBLEMS = [
         title: '도함수 조건으로 감소 구간 확인',
         content: tex`
           $f(x)$가 최고차항의 계수가 $1$인 삼차함수이므로 $f'(x)$는 최고차항의 계수가 $3$인 아래로 볼록한 이차함수입니다.<br/>
-          $f'\!\left(-\dfrac{1}{4}\right) = -\dfrac{1}{4} < 0$이고 $f'\!\left(\dfrac{1}{4}\right) < 0$이므로, 두 점 사이의 구간 $\left[-\dfrac{1}{4}, \dfrac{1}{4}\right]$에서 항상 $f'(x) < 0$입니다.<br/>
+          $f'\\!\\left(-\\dfrac{1}{4}\\right) = -\\dfrac{1}{4} < 0$이고 $f'\!\left(\dfrac{1}{4}\right) < 0$이므로, 두 점 사이의 구간 $\left[-\dfrac{1}{4}, \dfrac{1}{4}\right]$에서 항상 $f'(x) < 0$입니다.<br/>
           따라서 $f(x)$는 극댓값과 극솟값을 가지며, $x=0$은 극대와 극소 사이의 감소 구간에 포함됩니다.
         `
       },
@@ -228,7 +228,7 @@ const BASE_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 C'],
-        title: '$a_6 \to a_1$ 수형도 역추적 및 합 계산',
+        title: '$a_6 \\to a_1$ 수형도 역추적 및 합 계산',
         content: tex`
           <strong>[Case 1] $a_6 = 1$</strong> (역추적 5회):<br/>
           • $a_5$: $2$<br/>
@@ -274,7 +274,7 @@ const BASE_PROBLEMS = [
         code: '개념 A',
         title: '등비급수의 수렴 조건과 합 공식',
         formula: tex`a_n = a r^{n-1},\; |r|<1 \implies \sum_{n=1}^{\infty} a_n = \frac{a}{1-r}`,
-        why: '두 등비수열의 곱 $\{a_n b_n\}$도 공비가 $rs$인 등비수열이므로 급수 공식을 바로 적용할 수 있습니다.'
+        why: '두 등비수열의 곱 $\\{a_n b_n\\}$도 공비가 $rs$인 등비수열이므로 급수 공식을 바로 적용할 수 있습니다.'
       },
       {
         code: '개념 B',
@@ -430,10 +430,10 @@ const BASE_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 B', '개념 C'],
-        title: '최솟값 $\frac{5}{2}$ 조건으로 $a$ 확정',
+        title: '최솟값 $\\frac{5}{2}$ 조건으로 $a$ 확정',
         content: tex`
           $f'(t) = 3t^2 + 2at + b$는 대칭축이 $t = -\dfrac{a}{3}$인 아래로 볼록한 이차함수입니다.<br/>
-          모든 실수 $x$에 대해 $f'(g(x)) \ge m$이고 $g(x)$가 실수 전체에서 연속이며 최솟값 $\dfrac{5}{2}$를 가지므로, $g(x)$는 $f'(t)$의 증가 구간($t \ge -\dfrac{a}{3}$)에 위치하며 $f'\!\left(\dfrac{5}{2}\right) = m$이어야 합니다.<br/>
+          모든 실수 $x$에 대해 $f'(g(x)) \\ge m$이고 $g(x)$가 실수 전체에서 연속이며 최솟값 $\\dfrac{5}{2}$를 가지므로, $g(x)$는 $f'(t)$의 증가 구간($t \ge -\dfrac{a}{3}$)에 위치하며 $f'\!\left(\dfrac{5}{2}\right) = m$이어야 합니다.<br/>
           $$3\left(\frac{25}{4}\right) + 5a + b = a + b + 1 - \frac{(a+1)^2}{4}$$
           양변에서 $b$가 소거되고 $4$를 곱해 정리하면:
           $$75 + 20a = 4a + 4 - (a^2+2a+1) \implies a^2 + 18a + 72 = 0$$
@@ -731,7 +731,7 @@ const BASE_PROBLEMS = [
         step: 1,
         conceptCodes: ['개념 A'],
         action: '조건 (가), (나)로부터 $|a_n| = 2^n$임을 구하고, $n=1$부터 $10$까지 $|a_n|$의 총합을 계산한다.',
-        tip: '등비수열의 합 공식으로 $2+4+\dots+1024 = 2^{11}-2 = 2046$을 바로 구합니다.'
+        tip: '등비수열의 합 공식으로 $2+4+\\dots+1024 = 2^{11}-2 = 2046$을 바로 구합니다.'
       },
       {
         step: 2,
@@ -848,7 +848,7 @@ const BASE_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A', '개념 B'],
-        title: '두 극점 사이의 간격 $\beta - \alpha = 2$ 확정',
+        title: '두 극점 사이의 간격 $\\beta - \\alpha = 2$ 확정',
         content: tex`
           조건 (나)에서 $g(f(1))=2$이므로 $f'(x)=0$은 서로 다른 두 실근 $\alpha < \beta$를 가져야 하며, $\beta - \alpha \le 2$여야 합니다.<br/>
           만약 $\beta - \alpha < 2$라면, $\beta - 2 < t < \alpha$인 열린구간에서 항상 $g(t)=2$이므로 이 구간의 점 $a$에서 $\lim_{t\to a+}g(t) + \lim_{t\to a-}g(t) = 2 + 2 = 4 > 2$가 되어 조건 (가)에 모순입니다.<br/>
@@ -859,10 +859,10 @@ const BASE_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 C'],
-        title: '$f(1)=f(4)=\alpha$와 삼차함수 비율 관계 적용',
+        title: '$f(1)=f(4)=\\alpha$와 삼차함수 비율 관계 적용',
         content: tex`
           $g(f(1)) = g(f(4)) = 2$이므로 <strong>$f(1) = f(4) = \alpha$</strong>입니다.<br/>
-          $f'(x) = \dfrac{3}{2}(x-\alpha)(x-\alpha-2)$이고 $f(4) - f(1) = \int_1^4 f'(x)\,dx = 0$입니다.<br/>
+          $f'(x) = \\dfrac{3}{2}(x-\\alpha)(x-\\alpha-2)$이고 $f(4) - f(1) = \\int_1^4 f'(x)\,dx = 0$입니다.<br/>
           삼차함수에서 두 극점 사이의 거리가 $2$일 때, 극점에서 그은 수평선이 곡선과 다시 만나는 점까지의 거리는 비율 관계($2:1$)에 의해 $2 \times \dfrac{3}{2} = 3$입니다. 마침 $4 - 1 = 3$이므로 가능한 경우는 딱 2가지입니다:<br/>
           • <strong>[후보 1]</strong> $x=1$이 극대점($\alpha = 1$, $\beta = 3$): $f(x) = \dfrac{1}{2}(x-1)^2(x-4) + 1$<br/>
           • <strong>[후보 2]</strong> $x=4$가 극소점($\alpha = 2$, $\beta = 4$): $f(x) = \dfrac{1}{2}(x-4)^2(x-1) + 2$
@@ -975,7 +975,7 @@ const BASE_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 C'],
-        title: '구간별 정적분 $\int_2^4 f$, $\int_4^8 f$ 계산',
+        title: '구간별 정적분 $\\int_2^4 f$, $\\int_4^8 f$ 계산',
         content: tex`
           $y=2x$로 치환하면 $\displaystyle\int_{2a}^{2b} g(y)\,dy = \int_a^b g(2x)\cdot 2\,dx = 4\int_a^b f(x)\,dx$입니다.<br/><br/>
           1) 구간 $[2, 4]$:
@@ -1100,7 +1100,7 @@ const BASE_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 C'],
-        title: '$x > 0$에서 $h(x) \ge 0$ 조건으로 $a$의 최댓값 구하기',
+        title: '$x > 0$에서 $h(x) \\ge 0$ 조건으로 $a$의 최댓값 구하기',
         content: tex`
           $h(0) = a > 0$이고 $h'(x) = \dfrac{3}{4}x^2 - \dfrac{2a}{3}x - \dfrac{1}{2} = 0$은 음근 1개, 양근 1개를 갖습니다.<br/>
           따라서 $x < 0$에서 극댓값($>0$)을 갖고 음근에서 $x$축을 한 번 뚫으므로, $x > 0$에서 $h(x) \ge 0$이면 부호 변화가 오직 1번뿐입니다.<br/>
@@ -1155,15 +1155,15 @@ const BASE_PROBLEMS = [
       },
       {
         code: '개념 B',
-        title: '인덱스 이진 트리 추적 ($7 \to 3 \to 1$)',
+        title: '인덱스 이진 트리 추적 ($7 \\to 3 \\to 1$)',
         formula: tex`a_7 = a_2 a_3 - 2 = a_2(a_2 - 3) - 2 = 2`,
-        why: '홀수 $7 = 2\times 3 + 1$이므로 $a_7$은 $a_3$으로, $a_3$은 $a_2$로 표현되어 $a_2$에 관한 이차방정식이 완성됩니다.'
+        why: '홀수 $7 = 2\\times 3 + 1$이므로 $a_7$은 $a_3$으로, $a_3$은 $a_2$로 표현되어 $a_2$에 관한 이차방정식이 완성됩니다.'
       },
       {
         code: '개념 C',
-        title: '목표 항 $a_{25}$까지의 최단 경로 ($25 \leftarrow 12 \leftarrow 6 \leftarrow 3$)',
+        title: '목표 항 $a_{25}$까지의 최단 경로 ($25 \\leftarrow 12 \\leftarrow 6 \\leftarrow 3$)',
         formula: tex`25 = 2(12)+1,\; 12 = 2(6),\; 6 = 2(3)`,
-        why: '1부터 25까지 다 구할 필요 없이, $25$를 2로 나누며 거꾸로 올라가면 딱 3단계($a_3 \to a_6 \to a_{12} \to a_{25}$)면 끝납니다.'
+        why: '1부터 25까지 다 구할 필요 없이, $25$를 2로 나누며 거꾸로 올라가면 딱 3단계($a_3 \\to a_6 \\to a_{12} \\to a_{25}$)면 끝납니다.'
       }
     ],
     order: [
@@ -1182,7 +1182,7 @@ const BASE_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 C'],
-        action: '$a_3 \to a_6 \to a_{12} \to a_{25}$ 순서로 점화식을 3번만 적용해 $a_{25}$를 계산한다.',
+        action: '$a_3 \\to a_6 \\to a_{12} \\to a_{25}$ 순서로 점화식을 3번만 적용해 $a_{25}$를 계산한다.',
         tip: '짝수면 $\\times 4 + 1$, 홀수면 $\\times 4 - 2$를 적용합니다.'
       }
     ],
@@ -1212,7 +1212,7 @@ const BASE_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 C'],
-        title: '$a_3 \to a_6 \to a_{12} \to a_{25}$ 계산',
+        title: '$a_3 \\to a_6 \\to a_{12} \\to a_{25}$ 계산',
         content: tex`
           $a_2 = 4$이므로 $a_{2n} = 4a_n + 1$, $a_{2n+1} = 4a_n - 2$입니다.<br/>
           • $a_3 = 1$<br/>
@@ -1249,13 +1249,13 @@ const BASE_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '같은 물건의 분배 = 중복조합 ($ {}_n\mathrm{H}_r$)',
+        title: '같은 물건의 분배 = 중복조합 ($ {}_n\\mathrm{H}_r$)',
         formula: tex`x + y + z = r\;(x,y,z \ge 0) \implies {}_3\mathrm{H}_r = {}_{r+2}\mathrm{C}_r`,
         why: '같은 종류의 사탕과 초콜릿은 개수만 구분되므로 부정방정식의 음이 아닌 정수해의 개수와 같습니다.'
       },
       {
         code: '개념 B',
-        title: '하한 조건($\ge 1$)의 치환 처리',
+        title: '하한 조건($\\ge 1$)의 치환 처리',
         formula: tex`a \ge 1 \implies a' = a - 1 \ge 0 \text{ 으로 미리 1개 지급}`,
         why: 'A에게 사탕 1개, B에게 초콜릿 1개를 먼저 주고 남은 것만 분배하면 됩니다.'
       },

@@ -36,7 +36,7 @@ export const GOAL_CALC1_PROBLEMS = [
       },
       {
         code: '개념 B',
-        title: '넓이의 차 $B - A$ = 교점 $\mathrm{Q}$를 몰라도 되는 단일 정적분!',
+        title: '넓이의 차 $B - A$ = 교점 $\\mathrm{Q}$를 몰라도 되는 단일 정적분!',
         formula: tex`B - A = \int_{x_Q}^{3} (4x - f(x))\,dx - \int_{0}^{x_Q} (f(x) - 4x)\,dx = \int_{0}^{3} (4x - f(x))\,dx`,
         why: '무리수 교점 $x_Q$를 직접 구할 필요가 전혀 없습니다! 두 영역의 넓이 차는 $0$부터 $3$까지 한 번에 정적분하면 끝납니다.'
       }
@@ -59,7 +59,7 @@ export const GOAL_CALC1_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: '$f(x)$와 직선 $\mathrm{OP}$ 방정식 확정',
+        title: '$f(x)$와 직선 $\\mathrm{OP}$ 방정식 확정',
         content: tex`
           $f(x) = (x-1)(x-2)(x-c)$를 미분하여 $x=0$을 대입하면:
           $$f'(0) = (-1)(-2) + (-1)(-c) + (-2)(-c) = 2 + 3c = -7 \implies \mathbf{c = -3}$$
@@ -115,7 +115,7 @@ export const GOAL_CALC1_PROBLEMS = [
       },
       {
         code: '개념 B',
-        title: '점 $\mathrm{Q}$의 이동 거리 = 속도 절댓값 정적분 (삼각형 넓이 합)',
+        title: '점 $\\mathrm{Q}$의 이동 거리 = 속도 절댓값 정적분 (삼각형 넓이 합)',
         formula: tex`\int_2^6 |2t - 7|\,dt = \int_2^{7/2}(7-2t)\,dt + \int_{7/2}^6(2t-7)\,dt`,
         why: '일차함수 $|2t-7|$의 정적분은 직각삼각형 두 개의 넓이 합으로 5초 만에 계산됩니다.'
       }
@@ -144,7 +144,7 @@ export const GOAL_CALC1_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: '위치 차 $x_1(t) - x_2(t) \ge 0$ 확인',
+        title: '위치 차 $x_1(t) - x_2(t) \\ge 0$ 확인',
         content: tex`
           $v_1(t) - v_2(t) = (t^2 - 6t + 5) - (2t - 7) = t^2 - 8t + 12$이므로:
           $$x_1(t) - x_2(t) = \int_0^t (s^2 - 8s + 12)\,ds = \frac{1}{3}t^3 - 4t^2 + 12t = \frac{1}{3}t(t-6)^2 \ge 0 \quad (t \ge 0)$$
@@ -163,7 +163,7 @@ export const GOAL_CALC1_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 B'],
-        title: '점 $\mathrm{Q}$가 움직인 거리 계산',
+        title: '점 $\\mathrm{Q}$가 움직인 거리 계산',
         content: tex`
           $v_2(t) = 2t - 7$은 $t = \dfrac{7}{2}$에서 부호가 바뀌므로 두 삼각형 넓이 합으로 계산하면:
           $$\int_2^6 |2t - 7|\,dt = \frac{1}{2}\!\left(\frac{7}{2}-2\right)\!\cdot 3 + \frac{1}{2}\!\left(6-\frac{7}{2}\right)\!\cdot 5 = \frac{9}{4} + \frac{25}{4} = \frac{17}{2} \quad \text{(②)}$$
@@ -274,7 +274,7 @@ export const GOAL_CALC1_PROBLEMS = [
     track: '공통',
     number: 20,
     subject: '미적분Ⅰ',
-    title: '삼차함수 접선과 지름 $\mathrm{OB}$ 원 위의 점 $\mathrm{A}$',
+    title: '삼차함수 접선과 지름 $\\mathrm{OB}$ 원 위의 점 $\\mathrm{A}$',
     difficulty: '상 · 미적분Ⅰ 미분 20번 준킬러',
     statement: tex`
       <p>$a > \sqrt{2}$인 실수 $a$에 대하여 함수 $f(x) = -x^3 + ax^2 + 2x$가 있다.</p>
@@ -290,13 +290,13 @@ export const GOAL_CALC1_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '지름에 대한 원주각 $90^\circ$ $\iff$ 두 접선의 수직 조건',
+        title: '지름에 대한 원주각 $90^\\circ$ $\\iff$ 두 접선의 수직 조건',
         formula: tex`\mathrm{OA} \perp \mathrm{AB} \iff f'(0) \cdot f'(a) = -1`,
         why: '선분 $\\mathrm{OB}$를 지름으로 하는 원 위에 $\\mathrm{A}$가 있다는 것은 $\\angle\\mathrm{OAB} = 90^\\circ$, 즉 두 직선의 기울기 곱이 $-1$임을 뜻합니다!'
       },
       {
         code: '개념 B',
-        title: '직각삼각형 $\mathrm{OAB}$의 닮음으로 길이 곱 $\overline{\mathrm{OA}}\times\overline{\mathrm{AB}}$ 계산',
+        title: '직각삼각형 $\\mathrm{OAB}$의 닮음으로 길이 곱 $\\overline{\\mathrm{OA}}\\times\\overline{\\mathrm{AB}}$ 계산',
         formula: tex`\mathrm{A}(a, 2a),\; \mathrm{B}(5a, 0) \implies \overline{\mathrm{OA}}\times\overline{\mathrm{AB}} = (a\sqrt{5})(2a\sqrt{5}) = 10a^2`,
         why: '직각삼각형의 두 직각변 길이의 곱은 밑변 $\\overline{\\mathrm{OB}} \\times$ 높이($2a$)와도 같아서 $5a \\times 2a = 10a^2$으로 1초 만에 구할 수 있습니다!'
       }
@@ -325,7 +325,7 @@ export const GOAL_CALC1_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: '점 $\mathrm{A}(a, 2a)$ 구하기',
+        title: '점 $\\mathrm{A}(a, 2a)$ 구하기',
         content: tex`
           $f'(x) = -3x^2 + 2ax + 2$이므로 원점에서의 접선은 $y = f'(0)x = 2x$입니다.<br/>
           $-x^3 + ax^2 + 2x = 2x \implies x^2(x - a) = 0$이므로 $\mathrm{A}(a, 2a)$입니다.
@@ -334,7 +334,7 @@ export const GOAL_CALC1_PROBLEMS = [
       {
         step: 2,
         conceptCodes: ['개념 A'],
-        title: '수직 조건으로 $a^2 = \frac{5}{2}$ 확정',
+        title: '수직 조건으로 $a^2 = \\frac{5}{2}$ 확정',
         content: tex`
           $\mathrm{A}$가 지름 $\mathrm{OB}$ 원 위의 점이므로 $\mathrm{OA} \perp \mathrm{AB}$입니다.<br/>
           직선 $\mathrm{OA}$의 기울기는 $2$, 점 $\mathrm{A}$에서의 접선 기울기는 $f'(a) = -3a^2 + 2a^2 + 2 = 2 - a^2$이므로:
@@ -344,7 +344,7 @@ export const GOAL_CALC1_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 B'],
-        title: '점 $\mathrm{B}$ 좌표 및 $\overline{\mathrm{OA}} \times \overline{\mathrm{AB}}$ 계산',
+        title: '점 $\\mathrm{B}$ 좌표 및 $\\overline{\\mathrm{OA}} \\times \\overline{\\mathrm{AB}}$ 계산',
         content: tex`
           접선 $\mathrm{AB}$는 $\mathrm{A}(a, 2a)$를 지나고 기울기가 $-\dfrac{1}{2}$이므로 $y - 2a = -\dfrac{1}{2}(x - a)$.<br/>
           $y = 0$을 대입하면 $x = 5a$, 즉 $\mathrm{B}(5a, 0)$입니다.<br/>
@@ -385,7 +385,7 @@ export const GOAL_CALC1_PROBLEMS = [
       },
       {
         code: '개념 B',
-        title: '절댓값 최솟값 조건 $|g(x)| \ge |g(3)|$ $\implies g(3) = 0$',
+        title: '절댓값 최솟값 조건 $|g(x)| \\ge |g(3)|$ $\\implies g(3) = 0$',
         formula: tex`g(4) < 0,\; \lim_{x\to\infty} g(x) = +\infty \implies x > 4\text{에 } g(x)=0\text{ 존재} \implies |g(3)| = 0`,
         why: '만약 $g(4) > 0$이면 $x=4$에서 최솟값을 가지므로 $|g(3)| \\ge |g(4)|$와 모순! 따라서 $g(4) < 0$이고, $x>4$에서 반드시 $0$을 지나므로 $|g(x)|$의 최솟값은 $0$, 즉 $g(3)=0$입니다!'
       }
@@ -473,7 +473,7 @@ export const GOAL_CALC1_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '각 단위 구간의 넓이 = $1$, 정적분 값 $s_n \in \{+1, -1\}$',
+        title: '각 단위 구간의 넓이 = $1$, 정적분 값 $s_n \\in \\{+1, -1\\}$',
         formula: tex`\int_{n-1}^n |6(x-n+1)(x-n)|\,dx = 6 \cdot \frac{1^3}{6} = 1 \implies \int_{n-1}^n f(x)\,dx = s_n \in \{1, -1\}`,
         why: '연속 조건 때문에 각 구간 $[n-1, n]$ 내부에서는 부호가 일정하고, 그 적분값은 $+1$ 또는 $-1$뿐입니다!'
       },
@@ -508,7 +508,7 @@ export const GOAL_CALC1_PROBLEMS = [
       {
         step: 1,
         conceptCodes: ['개념 A'],
-        title: '각 구간의 정적분 $s_n \in \{+1, -1\}$ 설정',
+        title: '각 구간의 정적분 $s_n \\in \\{+1, -1\\}$ 설정',
         content: tex`
           $f(x)$가 연속이므로 각 구간 $[n-1, n]$에서 부호가 일정합니다. 넓이는 $6 \times \dfrac{1^3}{6} = 1$이므로 $\int_{n-1}^n f(x)\,dx = s_n \in \{+1, -1\}$입니다.
         `
@@ -526,7 +526,7 @@ export const GOAL_CALC1_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 A'],
-        title: '$\int_{1/2}^4 f(x)\,dx$ 계산',
+        title: '$\\int_{1/2}^4 f(x)\\,dx$ 계산',
         content: tex`
           구간 $[0, 1]$에서 $f(x) = 6x(1-x)$는 $x=\dfrac{1}{2}$ 대칭이므로 $\int_{1/2}^1 f(x)\,dx = \dfrac{1}{2}$.<br/>
           $$\therefore\; \int_{1/2}^4 f(x)\,dx = \frac{1}{2} + s_2 + s_3 + s_4 = \frac{1}{2} - 1 + 1 - 1 = -\frac{1}{2} \quad \text{(②)}$$
@@ -639,13 +639,13 @@ export const GOAL_CALC1_PROBLEMS = [
     concepts: [
       {
         code: '개념 A',
-        title: '$x=0$ 대입(연속성)과 양변 미분 후 $x \to 0+$ 극한(미분가능성)',
+        title: '$x=0$ 대입(연속성)과 양변 미분 후 $x \\to 0+$ 극한(미분가능성)',
         formula: tex`x=0 \implies f(1) = b = 1, \qquad x\to 0+ \implies f'(1) - f(0) = a \implies a = 1`,
         why: '조건 (나)에 $x=0$을 대입하고, 한 번 미분해서 $x=0$을 대입하면 경계점 $x=1$에서의 연속·미분가능성으로 $a, b$가 바로 결정됩니다!'
       },
       {
         code: '개념 B',
-        title: '구간 평행이동 적분 $\int_1^2 f(x)\,dx = \int_0^1 f(x+1)\,dx$',
+        title: '구간 평행이동 적분 $\\int_1^2 f(x)\\,dx = \\int_0^1 f(x+1)\\,dx$',
         formula: tex`\int_1^2 f(x)\,dx = \int_0^1 f(x+1)\,dx = \int_0^1 (x^2 + x + 1)\,dx`,
         why: '$x \\in [0, 1]$일 때 $f(x+1)$이 정확히 $[1, 2]$ 구간을 덮으므로 식을 그대로 대입해 적분하면 끝납니다.'
       }
@@ -693,7 +693,7 @@ export const GOAL_CALC1_PROBLEMS = [
       {
         step: 3,
         conceptCodes: ['개념 B'],
-        title: '$60\int_1^2 f(x)\,dx$ 계산',
+        title: '$60\\int_1^2 f(x)\\,dx$ 계산',
         content: tex`
           $0 \le x \le 1$에서 $f(x) = x$이므로 $f(x+1) = x^2 + x + 1$입니다.
           $$\int_1^2 f(x)\,dx = \int_0^1 f(x+1)\,dx = \int_0^1 (x^2 + x + 1)\,dx = \frac{1}{3} + \frac{1}{2} + 1 = \frac{11}{6}$$
