@@ -723,7 +723,11 @@ body {
   font-size: 12px;
   font-weight: 500;
   color: var(--text-secondary);
-  line-height: 1.4;
+  line-height: 1.45;
+}
+
+.problem-item-sub .katex {
+  font-size: 0.96em;
 }
 
 /* =========================================================================

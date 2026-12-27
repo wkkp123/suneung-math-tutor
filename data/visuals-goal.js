@@ -162,9 +162,9 @@ export const GOAL_VISUALS = {
         <rect x="358" y="48" width="168" height="138" rx="10" fill="#edf2ff" stroke="#91a7ff"/>
         <text x="370" y="72" font-size="11.5" font-weight="800" fill="#364fc7">60° 삼각비 직관</text>
         <text x="370" y="96" font-size="11" fill="#343a40">• OB = L/2 (원점 대칭)</text>
-        <text x="370" y="116" font-size="11" fill="#343a40">• x_B = (L/2)cos60° = L/4</text>
+        <text x="370" y="116" font-size="11" fill="#343a40">• x<tspan baseline-shift="sub" font-size="8.5">B</tspan> = (L/2)cos60° = L/4</text>
         <text x="370" y="136" font-size="11" fill="#343a40">• tan(a·L/4) = tan(π/4) = 1</text>
-        <text x="370" y="162" font-size="11.5" font-weight="800" fill="#2b8a3e">⇒ y_B = √3L/4 = 1!</text>
+        <text x="370" y="162" font-size="11.5" font-weight="800" fill="#2b8a3e">⇒ y<tspan baseline-shift="sub" font-size="8.5">B</tspan> = √3L/4 = 1!</text>
       </svg>
     `
   },
@@ -199,7 +199,7 @@ export const GOAL_VISUALS = {
     svg: `
       <svg viewBox="0 0 540 215" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;">
         <rect x="0" y="0" width="540" height="215" rx="12" fill="#fbfcff" stroke="#e2e8f0"/>
-        <text x="16" y="24" font-size="12" font-weight="800" fill="#364fc7">x < 0에서 −|h(x)|, x > 0에서 +|h(x)| → x=0에서 h(0)=0이면 부호가 두 번 뒤집혀 부드럽게 연결!</text>
+        <text x="16" y="24" font-size="12" font-weight="800" fill="#364fc7">x &lt; 0에서 −|h(x)|, x &gt; 0에서 +|h(x)| → x=0에서 h(0)=0이면 부호가 두 번 뒤집혀 부드럽게 연결!</text>
         <!-- Left panel: h(x) -->
         <line x1="35" y1="125" x2="235" y2="125" stroke="#868e96" stroke-width="1.4"/>
         <line x1="125" y1="185" x2="125" y2="50" stroke="#868e96" stroke-width="1.4"/>
@@ -225,11 +225,11 @@ export const GOAL_VISUALS = {
   },
 
   '2021-na-18': {
-    caption: '1/4 < a < 1 일 때 감소 로그(log_a x)와 증가 로그(log_{4a} x)의 y = ±1 교점 4개',
+    caption: '$\\dfrac{1}{4} < a < 1$ 일 때 감소 로그($\\log_a x$)와 증가 로그($\\log_{4a} x$)의 $y = \\pm 1$ 교점 4개',
     svg: `
       <svg viewBox="0 0 540 215" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;">
         <rect x="0" y="0" width="540" height="215" rx="12" fill="#fbfcff" stroke="#e2e8f0"/>
-        <text x="16" y="24" font-size="12" font-weight="800" fill="#364fc7">1/4 < a < 1 ⇒ log_a x는 감소(밑<1), log_{4a} x는 증가(밑>1)!</text>
+        <text x="16" y="24" font-size="12" font-weight="800" fill="#364fc7">1/4 &lt; a &lt; 1 ⇒ log<tspan baseline-shift="sub" font-size="8.5">a</tspan> x는 감소(밑&lt;1), log<tspan baseline-shift="sub" font-size="8.5">4a</tspan> x는 증가(밑&gt;1)!</text>
         <!-- Axes -->
         <line x1="45" y1="120" x2="355" y2="120" stroke="#495057" stroke-width="1.6"/>
         <line x1="65" y1="195" x2="65" y2="40" stroke="#495057" stroke-width="1.6"/>
@@ -293,7 +293,7 @@ export const GOAL_VISUALS = {
     svg: `
       <svg viewBox="0 0 540 200" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;">
         <rect x="0" y="0" width="540" height="200" rx="12" fill="#fbfcff" stroke="#e2e8f0"/>
-        <text x="16" y="24" font-size="12" font-weight="800" fill="#364fc7">분모 k(k+1)로 통분하면: a_n ≤ 0일 때 분자 +k, a_n > 0일 때 분자 −(k+1)</text>
+        <text x="16" y="24" font-size="12" font-weight="800" fill="#364fc7">분모 k(k+1)로 통분하면: aₙ ≤ 0일 때 분자 +k, aₙ &gt; 0일 때 분자 −(k+1)</text>
         <!-- Cycle boxes -->
         <rect x="24" y="54" width="66" height="44" rx="8" fill="#edf2ff" stroke="#3b5bdb" stroke-width="2"/>
         <text x="57" y="73" font-size="11" font-weight="800" text-anchor="middle" fill="#364fc7">a₁ = 0</text>
@@ -323,7 +323,7 @@ export const GOAL_VISUALS = {
         <text x="394" y="82" font-size="14" text-anchor="middle" fill="#495057">→</text>
 
         <rect x="408" y="54" width="108" height="44" rx="8" fill="#edf2ff" stroke="#3b5bdb" stroke-width="2"/>
-        <text x="462" y="73" font-size="11" font-weight="800" text-anchor="middle" fill="#364fc7">a_{2k+2} = 0!</text>
+        <text x="462" y="73" font-size="11" font-weight="800" text-anchor="middle" fill="#364fc7">a<tspan baseline-shift="sub" font-size="8.5">2k+2</tspan> = 0!</text>
         <text x="462" y="90" font-size="10" text-anchor="middle" fill="#2b8a3e">주기 = 2k+1</text>
 
         <!-- Result banner -->

@@ -107,7 +107,8 @@ function getFilteredProblems() {
       if (p.year < minY || p.year > maxY) return false;
     }
     if (q) {
-      const hay = `${p.year} ${p.track} ${p.number}번 ${p.subject} ${p.title} ${p.difficulty}`.toLowerCase();
+      const cleanTitle = p.title.replace(/\$/g, '').replace(/\\mathrm\{([^}]*)\}/g, '$1');
+      const hay = `${p.year} ${p.track} ${p.number}번 ${p.subject} ${p.title} ${cleanTitle} ${p.difficulty}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -223,6 +224,8 @@ function renderProblemList() {
       renderAll();
     });
   });
+
+  renderMath(el.problemList);
 }
 
 function highlightConcepts(codes) {
@@ -485,6 +488,7 @@ function checkAnswer() {
     el.answerFeedback.textContent =
       '오답입니다. 해설을 바로 열기보다 우측 스튜디오의 STAGE 00 첫 발상과 STAGE 02 실전 발문을 먼저 확인해 스스로 재도전해보세요!';
   }
+  renderMath(el.answerFeedback);
 }
 
 function resetAllFilters() {
@@ -611,11 +615,28 @@ el.resetStepsBtn.addEventListener('click', () => {
   renderSolutionSteps(p);
 });
 
-// Initialize after KaTeX scripts load
+// Initialize after KaTeX scripts load (with safe retry for CDN defer timing)
+function ensureAllMathRendered() {
+  const appRoot = document.getElementById('app');
+  if (typeof window.renderMathInElement === 'function') {
+    renderMath(appRoot);
+    return true;
+  }
+  return false;
+}
+
 window.addEventListener('DOMContentLoaded', () => {
   renderAll();
+  if (!ensureAllMathRendered()) {
+    let attempts = 0;
+    const timer = setInterval(() => {
+      attempts += 1;
+      if (ensureAllMathRendered() || attempts >= 50) {
+        clearInterval(timer);
+      }
+    }, 80);
+  }
   window.addEventListener('load', () => {
-    renderMath(document.getElementById('problemPane'));
-    renderMath(document.querySelector('.tutor-pane'));
+    ensureAllMathRendered();
   });
 });
